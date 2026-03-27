@@ -1,0 +1,103 @@
+/* الخلفيه الاساسيه  */
+.home{
+background-image: url(../img/oo.jpeg);
+background-position: center center;
+background-size: cover;
+height: 100vh;
+width: 100%;
+color: white
+
+  
+}
+
+/* الكلام في الخلفيه */
+.home1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0,0,0,0.6);
+    width: 100%;
+    height: 100%;
+}
+/* انميشن تحريك الكلام */
+.home2 h1::after{
+content: "|";
+animation-name: eslam;
+animation-duration: 6s;
+animation-iteration-count: infinite;
+}
+@keyframes eslam{
+0%{content: "|";}
+10%{content: "H|";}
+20%{content: "HI|";}
+30%{content: "HIM|";}
+40%{content: "HIMS|";}
+50%{content: "|";}
+60%{content: "|HIMS";}
+70%{content: "|HIM";}
+80%{content: "|HI";}
+90%{content: "|H";}
+100%{content: "|";}
+}
+
+/* خلفيه السكاشن وجميع المساجات الداخليه */
+.s2{
+    background-color: rgb(113, 174, 194);
+   padding-top: 5%;
+   padding-bottom: 5%;
+
+}
+/* مساحه داخليه لسليدر الصور */
+.carousel-inner{
+    padding-top: 8%;
+}
+/* مساحات داخليه للفيديوهات */
+.ds{
+    padding-top: 10%;
+    padding-bottom: 10%;
+    padding-right: 10%;
+}
+.c{
+    width: 100%;
+    height: 100%;
+}
+/* السكشن */
+/* السكشن */
+#container{
+width:100%;
+height:100vh;   /* يملا الشاشة */
+position:relative;
+overflow:hidden;
+}
+
+/* الموديل */
+model-viewer{
+width:100%;
+height:100%;
+display:block;
+}
+
+  .controls-overlay{
+   
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    gap: 10px;
+    z-index: 10;
+  }
+  
+  button {
+    padding: 10px 15px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  button:active { background: #0056b3; }
+
+
+
